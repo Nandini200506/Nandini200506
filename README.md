@@ -14,11 +14,7 @@
 - AI/ML
 - Generative AI
 
-## Projects
-- Python OOPs
-- SQL Practice
-- Data Analytics Projects
-- Machine Learning Projects
+
 
 ## Connect With Me
 LinkedIn: https://www.linkedin.com/in/nandini6032005/
